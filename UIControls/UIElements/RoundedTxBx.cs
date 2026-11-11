@@ -127,6 +127,15 @@ namespace PrimeMaintenance.UIElements
         }
 
         [Category("Custom Properties")]
+        [DefaultValue(false)]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
+        public bool ReadOnly
+        {
+            get { return textBox1.ReadOnly; }
+            set { textBox1.ReadOnly = value; }
+        }
+
+        [Category("Custom Properties")]
         public override Color BackColor
         {
             get { return base.BackColor; }

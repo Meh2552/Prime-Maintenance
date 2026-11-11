@@ -1,18 +1,12 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
+using System.Text.RegularExpressions;
 
 namespace PrimeMaintenance
 {
     public class Validator
     {
-        private MainSystem sys;
-
-        public Validator(MainSystem system)
-        {
-            this.sys = system;
-        }
-
         public string readString(string input)
         {
             if (input == null || input.Trim().Length == 0)
@@ -79,5 +73,15 @@ namespace PrimeMaintenance
             }
         }
 
+        public bool validateCharacters(string input)
+        {
+            String pattern = @"^[a-zA-Z0-9-_.]+$";
+            return Regex.IsMatch(input, pattern);
+        }
+
+        public bool validateCharacters(string input, string pattern)
+        {
+            return Regex.IsMatch(input, pattern);
+        }
     }
 }

@@ -27,6 +27,12 @@ namespace PrimeMaintenance
             using (var s = new DataSession(conString, false)) return s.GetTable(sql, ps);
         }
 
+        public DataRow RowFromTable(string sql, params SqlParameter[] ps)
+        {
+            DataTable dt = GetTable(sql, ps);
+            return dt.Rows.Count > 0 ? dt.Rows[0] : null;
+        }
+
         // Multi-statement work: all or nothing
         public T InTransaction<T>(Func<DataSession, T> work)
         {
@@ -41,6 +47,16 @@ namespace PrimeMaintenance
         public void InTransaction(Action<DataSession> work)
         {
             InTransaction<object>(s => { work(s); return null; });
+        }
+
+        public static string LikePattern(string search)
+        {
+            search = (search ?? "").Trim();
+            string escaped = search.Replace("\\", "\\\\")
+                                   .Replace("%", "\\%")
+                                   .Replace("_", "\\_")
+                                   .Replace("[", "\\[");
+            return "%" + escaped + "%";
         }
     }
 

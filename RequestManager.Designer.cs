@@ -1,0 +1,518 @@
+﻿namespace PrimeMaintenance
+{
+    partial class RequestManager
+    {
+        /// <summary> 
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary> 
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Component Designer generated code
+
+        /// <summary> 
+        /// Required method for Designer support - do not modify 
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            components = new System.ComponentModel.Container();
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
+            tblpnHeader = new TableLayoutPanel();
+            pnHeader = new Panel();
+            btnHome = new Button();
+            btnReload = new Button();
+            btnSearch = new Button();
+            txbxSearch = new PrimeMaintenance.UIElements.RoundedTxBx();
+            tblpnSideInfo = new TableLayoutPanel();
+            tblpnSideInfoLayout = new TableLayoutPanel();
+            pnSideInfo = new Panel();
+            txbxProductInfoSI = new TextBox();
+            btnCloseSideInfo = new Button();
+            lbCaptionSI = new Label();
+            pnSideInfoButtons = new Panel();
+            btnDeleteSelected = new Button();
+            btnEditSelected = new Button();
+            pnRequestMain = new Panel();
+            btnFilter = new Button();
+            rbtnPending = new RadioButton();
+            rbtnOngoing = new RadioButton();
+            rbtnAll = new RadioButton();
+            rbtnCompleted = new RadioButton();
+            btnCreate = new Button();
+            dtgridRequestFields = new DataGridView();
+            toolTip1 = new ToolTip(components);
+            tblpnHeader.SuspendLayout();
+            pnHeader.SuspendLayout();
+            tblpnSideInfo.SuspendLayout();
+            tblpnSideInfoLayout.SuspendLayout();
+            pnSideInfo.SuspendLayout();
+            pnSideInfoButtons.SuspendLayout();
+            pnRequestMain.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dtgridRequestFields).BeginInit();
+            SuspendLayout();
+            // 
+            // tblpnHeader
+            // 
+            tblpnHeader.ColumnCount = 1;
+            tblpnHeader.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50F));
+            tblpnHeader.Controls.Add(pnHeader, 0, 0);
+            tblpnHeader.Controls.Add(tblpnSideInfo, 0, 1);
+            tblpnHeader.Dock = DockStyle.Fill;
+            tblpnHeader.Location = new Point(0, 0);
+            tblpnHeader.Margin = new Padding(0);
+            tblpnHeader.Name = "tblpnHeader";
+            tblpnHeader.RowCount = 2;
+            tblpnHeader.RowStyles.Add(new RowStyle(SizeType.Absolute, 69F));
+            tblpnHeader.RowStyles.Add(new RowStyle(SizeType.Percent, 50F));
+            tblpnHeader.Size = new Size(1073, 779);
+            tblpnHeader.TabIndex = 0;
+            // 
+            // pnHeader
+            // 
+            pnHeader.BackColor = Color.Black;
+            pnHeader.Controls.Add(btnHome);
+            pnHeader.Controls.Add(btnReload);
+            pnHeader.Controls.Add(btnSearch);
+            pnHeader.Controls.Add(txbxSearch);
+            pnHeader.Dock = DockStyle.Fill;
+            pnHeader.Location = new Point(0, 0);
+            pnHeader.Margin = new Padding(0);
+            pnHeader.Name = "pnHeader";
+            pnHeader.Size = new Size(1073, 69);
+            pnHeader.TabIndex = 0;
+            // 
+            // btnHome
+            // 
+            btnHome.BackColor = Color.Transparent;
+            btnHome.Cursor = Cursors.Hand;
+            btnHome.FlatAppearance.BorderSize = 0;
+            btnHome.FlatStyle = FlatStyle.Flat;
+            btnHome.Font = new Font("Microsoft YaHei UI", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnHome.ForeColor = Color.White;
+            btnHome.Image = Properties.Resources.home;
+            btnHome.Location = new Point(15, 3);
+            btnHome.Margin = new Padding(4, 3, 4, 3);
+            btnHome.Name = "btnHome";
+            btnHome.Size = new Size(47, 66);
+            btnHome.TabIndex = 6;
+            btnHome.UseVisualStyleBackColor = false;
+            btnHome.Click += btnHome_Click;
+            // 
+            // btnReload
+            // 
+            btnReload.BackColor = Color.Transparent;
+            btnReload.Cursor = Cursors.Hand;
+            btnReload.FlatAppearance.BorderSize = 0;
+            btnReload.FlatStyle = FlatStyle.Flat;
+            btnReload.Font = new Font("Microsoft YaHei UI", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnReload.ForeColor = Color.White;
+            btnReload.Image = Properties.Resources.refresh;
+            btnReload.Location = new Point(69, 3);
+            btnReload.Margin = new Padding(4, 3, 4, 3);
+            btnReload.Name = "btnReload";
+            btnReload.Size = new Size(47, 66);
+            btnReload.TabIndex = 5;
+            btnReload.UseVisualStyleBackColor = false;
+            btnReload.Click += btnReload_Click;
+            // 
+            // btnSearch
+            // 
+            btnSearch.Anchor = AnchorStyles.Left;
+            btnSearch.BackColor = Color.White;
+            btnSearch.Cursor = Cursors.Hand;
+            btnSearch.FlatAppearance.BorderSize = 0;
+            btnSearch.FlatAppearance.MouseOverBackColor = Color.White;
+            btnSearch.FlatStyle = FlatStyle.Flat;
+            btnSearch.Image = Properties.Resources.search;
+            btnSearch.Location = new Point(524, 18);
+            btnSearch.Margin = new Padding(0);
+            btnSearch.Name = "btnSearch";
+            btnSearch.Size = new Size(34, 31);
+            btnSearch.TabIndex = 5;
+            btnSearch.UseVisualStyleBackColor = false;
+            btnSearch.Click += btnSearch_Click;
+            // 
+            // txbxSearch
+            // 
+            txbxSearch.Anchor = AnchorStyles.Left;
+            txbxSearch.BackColor = Color.White;
+            txbxSearch.BorderRadius = 15;
+            txbxSearch.CausesValidation = false;
+            txbxSearch.Font = new Font("Microsoft Sans Serif", 9.5F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            txbxSearch.ForeColor = Color.FromArgb(64, 64, 64);
+            txbxSearch.Location = new Point(124, 16);
+            txbxSearch.Margin = new Padding(5);
+            txbxSearch.Name = "txbxSearch";
+            txbxSearch.Padding = new Padding(23, 8, 12, 8);
+            txbxSearch.PlaceholderText = "Search";
+            txbxSearch.Size = new Size(444, 33);
+            txbxSearch.TabIndex = 0;
+            txbxSearch.UnderlinedStyle = true;
+            // 
+            // tblpnSideInfo
+            // 
+            tblpnSideInfo.BackColor = Color.FromArgb(22, 35, 26);
+            tblpnSideInfo.ColumnCount = 2;
+            tblpnSideInfo.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 76.52174F));
+            tblpnSideInfo.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 292F));
+            tblpnSideInfo.Controls.Add(tblpnSideInfoLayout, 1, 0);
+            tblpnSideInfo.Controls.Add(pnRequestMain, 0, 0);
+            tblpnSideInfo.Dock = DockStyle.Fill;
+            tblpnSideInfo.Location = new Point(0, 69);
+            tblpnSideInfo.Margin = new Padding(0);
+            tblpnSideInfo.Name = "tblpnSideInfo";
+            tblpnSideInfo.RowCount = 1;
+            tblpnSideInfo.RowStyles.Add(new RowStyle(SizeType.Percent, 50F));
+            tblpnSideInfo.Size = new Size(1073, 710);
+            tblpnSideInfo.TabIndex = 1;
+            // 
+            // tblpnSideInfoLayout
+            // 
+            tblpnSideInfoLayout.ColumnCount = 1;
+            tblpnSideInfoLayout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50F));
+            tblpnSideInfoLayout.Controls.Add(pnSideInfo, 0, 0);
+            tblpnSideInfoLayout.Controls.Add(pnSideInfoButtons, 0, 1);
+            tblpnSideInfoLayout.Dock = DockStyle.Fill;
+            tblpnSideInfoLayout.Location = new Point(781, 0);
+            tblpnSideInfoLayout.Margin = new Padding(0);
+            tblpnSideInfoLayout.Name = "tblpnSideInfoLayout";
+            tblpnSideInfoLayout.RowCount = 2;
+            tblpnSideInfoLayout.RowStyles.Add(new RowStyle(SizeType.Percent, 50F));
+            tblpnSideInfoLayout.RowStyles.Add(new RowStyle(SizeType.Absolute, 73F));
+            tblpnSideInfoLayout.Size = new Size(292, 710);
+            tblpnSideInfoLayout.TabIndex = 3;
+            // 
+            // pnSideInfo
+            // 
+            pnSideInfo.BackColor = Color.FromArgb(35, 76, 106);
+            pnSideInfo.Controls.Add(txbxProductInfoSI);
+            pnSideInfo.Controls.Add(btnCloseSideInfo);
+            pnSideInfo.Controls.Add(lbCaptionSI);
+            pnSideInfo.Dock = DockStyle.Fill;
+            pnSideInfo.Location = new Point(0, 0);
+            pnSideInfo.Margin = new Padding(0);
+            pnSideInfo.Name = "pnSideInfo";
+            pnSideInfo.Size = new Size(292, 637);
+            pnSideInfo.TabIndex = 3;
+            // 
+            // txbxProductInfoSI
+            // 
+            txbxProductInfoSI.BackColor = Color.FromArgb(35, 76, 106);
+            txbxProductInfoSI.BorderStyle = BorderStyle.None;
+            txbxProductInfoSI.Font = new Font("Yu Gothic UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            txbxProductInfoSI.ForeColor = Color.White;
+            txbxProductInfoSI.Location = new Point(22, 42);
+            txbxProductInfoSI.Margin = new Padding(0);
+            txbxProductInfoSI.Multiline = true;
+            txbxProductInfoSI.Name = "txbxProductInfoSI";
+            txbxProductInfoSI.ReadOnly = true;
+            txbxProductInfoSI.ScrollBars = ScrollBars.Vertical;
+            txbxProductInfoSI.Size = new Size(270, 595);
+            txbxProductInfoSI.TabIndex = 2;
+            txbxProductInfoSI.Text = "Name: Shoe name model 123456789 - Real Color\r\nBrand: Brand name\r\nQuantity 29\r\nOther Infor: 213\r\nDescription: Description for a shoe made by brand name this is reall long";
+            // 
+            // btnCloseSideInfo
+            // 
+            btnCloseSideInfo.BackColor = Color.Transparent;
+            btnCloseSideInfo.Cursor = Cursors.Hand;
+            btnCloseSideInfo.FlatAppearance.BorderSize = 0;
+            btnCloseSideInfo.FlatStyle = FlatStyle.Flat;
+            btnCloseSideInfo.Font = new Font("Microsoft YaHei UI", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnCloseSideInfo.ForeColor = Color.White;
+            btnCloseSideInfo.Location = new Point(0, 0);
+            btnCloseSideInfo.Margin = new Padding(4, 3, 4, 3);
+            btnCloseSideInfo.Name = "btnCloseSideInfo";
+            btnCloseSideInfo.Size = new Size(35, 39);
+            btnCloseSideInfo.TabIndex = 4;
+            btnCloseSideInfo.Text = "X";
+            btnCloseSideInfo.UseVisualStyleBackColor = false;
+            btnCloseSideInfo.Click += btnCloseSideInfo_Click;
+            // 
+            // lbCaptionSI
+            // 
+            lbCaptionSI.AutoSize = true;
+            lbCaptionSI.Font = new Font("Yu Gothic UI Light", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lbCaptionSI.ForeColor = Color.White;
+            lbCaptionSI.Location = new Point(167, 12);
+            lbCaptionSI.Margin = new Padding(4, 0, 4, 0);
+            lbCaptionSI.Name = "lbCaptionSI";
+            lbCaptionSI.Size = new Size(93, 15);
+            lbCaptionSI.TabIndex = 1;
+            lbCaptionSI.Text = "Selected Request";
+            // 
+            // pnSideInfoButtons
+            // 
+            pnSideInfoButtons.BackColor = Color.FromArgb(35, 76, 106);
+            pnSideInfoButtons.Controls.Add(btnDeleteSelected);
+            pnSideInfoButtons.Controls.Add(btnEditSelected);
+            pnSideInfoButtons.Dock = DockStyle.Fill;
+            pnSideInfoButtons.Location = new Point(0, 637);
+            pnSideInfoButtons.Margin = new Padding(0);
+            pnSideInfoButtons.Name = "pnSideInfoButtons";
+            pnSideInfoButtons.Size = new Size(292, 73);
+            pnSideInfoButtons.TabIndex = 4;
+            // 
+            // btnDeleteSelected
+            // 
+            btnDeleteSelected.BackColor = Color.Black;
+            btnDeleteSelected.Cursor = Cursors.Hand;
+            btnDeleteSelected.FlatAppearance.BorderSize = 0;
+            btnDeleteSelected.FlatStyle = FlatStyle.Flat;
+            btnDeleteSelected.Font = new Font("Microsoft YaHei UI", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnDeleteSelected.ForeColor = Color.Tomato;
+            btnDeleteSelected.Location = new Point(152, 22);
+            btnDeleteSelected.Margin = new Padding(4, 3, 4, 3);
+            btnDeleteSelected.Name = "btnDeleteSelected";
+            btnDeleteSelected.Size = new Size(122, 39);
+            btnDeleteSelected.TabIndex = 4;
+            btnDeleteSelected.Text = "Remove Selected";
+            btnDeleteSelected.UseVisualStyleBackColor = false;
+            btnDeleteSelected.Click += btnDeleteSelected_Click;
+            // 
+            // btnEditSelected
+            // 
+            btnEditSelected.BackColor = Color.Silver;
+            btnEditSelected.Cursor = Cursors.Hand;
+            btnEditSelected.FlatAppearance.BorderSize = 0;
+            btnEditSelected.FlatStyle = FlatStyle.Flat;
+            btnEditSelected.Font = new Font("Microsoft YaHei UI", 9F);
+            btnEditSelected.Location = new Point(22, 22);
+            btnEditSelected.Margin = new Padding(4, 3, 4, 3);
+            btnEditSelected.Name = "btnEditSelected";
+            btnEditSelected.Size = new Size(122, 39);
+            btnEditSelected.TabIndex = 3;
+            btnEditSelected.Text = "Edit Selected";
+            btnEditSelected.UseVisualStyleBackColor = false;
+            btnEditSelected.Click += btnEditSelected_Click;
+            // 
+            // pnRequestMain
+            // 
+            pnRequestMain.Controls.Add(btnFilter);
+            pnRequestMain.Controls.Add(rbtnPending);
+            pnRequestMain.Controls.Add(rbtnOngoing);
+            pnRequestMain.Controls.Add(rbtnAll);
+            pnRequestMain.Controls.Add(rbtnCompleted);
+            pnRequestMain.Controls.Add(btnCreate);
+            pnRequestMain.Controls.Add(dtgridRequestFields);
+            pnRequestMain.Dock = DockStyle.Fill;
+            pnRequestMain.Location = new Point(0, 0);
+            pnRequestMain.Margin = new Padding(0);
+            pnRequestMain.Name = "pnRequestMain";
+            pnRequestMain.Size = new Size(781, 710);
+            pnRequestMain.TabIndex = 4;
+            // 
+            // btnFilter
+            // 
+            btnFilter.BackColor = Color.Silver;
+            btnFilter.Cursor = Cursors.Hand;
+            btnFilter.FlatAppearance.BorderSize = 0;
+            btnFilter.FlatStyle = FlatStyle.Flat;
+            btnFilter.Font = new Font("Microsoft YaHei UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnFilter.ForeColor = Color.Black;
+            btnFilter.Image = Properties.Resources.filter;
+            btnFilter.ImageAlign = ContentAlignment.MiddleLeft;
+            btnFilter.Location = new Point(200, 28);
+            btnFilter.Margin = new Padding(4, 3, 4, 3);
+            btnFilter.Name = "btnFilter";
+            btnFilter.Padding = new Padding(12, 0, 0, 0);
+            btnFilter.Size = new Size(50, 38);
+            btnFilter.TabIndex = 24;
+            btnFilter.TextAlign = ContentAlignment.MiddleLeft;
+            toolTip1.SetToolTip(btnFilter, "Filter for range of dates or time");
+            btnFilter.UseVisualStyleBackColor = false;
+            btnFilter.Click += btnFilter_Click;
+            // 
+            // rbtnPending
+            // 
+            rbtnPending.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            rbtnPending.AutoSize = true;
+            rbtnPending.Font = new Font("Microsoft YaHei UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            rbtnPending.ForeColor = Color.White;
+            rbtnPending.Location = new Point(472, 39);
+            rbtnPending.Name = "rbtnPending";
+            rbtnPending.Size = new Size(77, 23);
+            rbtnPending.TabIndex = 23;
+            rbtnPending.Text = "Pending";
+            rbtnPending.UseVisualStyleBackColor = true;
+            rbtnPending.CheckedChanged += rbtn_CheckedChanged;
+            // 
+            // rbtnOngoing
+            // 
+            rbtnOngoing.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            rbtnOngoing.AutoSize = true;
+            rbtnOngoing.Font = new Font("Microsoft YaHei UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            rbtnOngoing.ForeColor = Color.White;
+            rbtnOngoing.Location = new Point(555, 39);
+            rbtnOngoing.Name = "rbtnOngoing";
+            rbtnOngoing.Size = new Size(81, 23);
+            rbtnOngoing.TabIndex = 22;
+            rbtnOngoing.Text = "Ongoing";
+            rbtnOngoing.UseVisualStyleBackColor = true;
+            rbtnOngoing.CheckedChanged += rbtn_CheckedChanged;
+            // 
+            // rbtnAll
+            // 
+            rbtnAll.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            rbtnAll.AutoSize = true;
+            rbtnAll.Checked = true;
+            rbtnAll.Font = new Font("Microsoft YaHei UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            rbtnAll.ForeColor = Color.White;
+            rbtnAll.Location = new Point(424, 39);
+            rbtnAll.Name = "rbtnAll";
+            rbtnAll.Size = new Size(42, 23);
+            rbtnAll.TabIndex = 21;
+            rbtnAll.TabStop = true;
+            rbtnAll.Text = "All";
+            rbtnAll.UseVisualStyleBackColor = true;
+            rbtnAll.CheckedChanged += rbtn_CheckedChanged;
+            // 
+            // rbtnCompleted
+            // 
+            rbtnCompleted.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            rbtnCompleted.AutoSize = true;
+            rbtnCompleted.Font = new Font("Microsoft YaHei UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            rbtnCompleted.ForeColor = Color.White;
+            rbtnCompleted.Location = new Point(642, 39);
+            rbtnCompleted.Name = "rbtnCompleted";
+            rbtnCompleted.Size = new Size(94, 23);
+            rbtnCompleted.TabIndex = 19;
+            rbtnCompleted.Text = "Completed";
+            rbtnCompleted.UseVisualStyleBackColor = true;
+            rbtnCompleted.CheckedChanged += rbtn_CheckedChanged;
+            // 
+            // btnCreate
+            // 
+            btnCreate.BackColor = Color.Silver;
+            btnCreate.Cursor = Cursors.Hand;
+            btnCreate.FlatAppearance.BorderSize = 0;
+            btnCreate.FlatStyle = FlatStyle.Flat;
+            btnCreate.Font = new Font("Microsoft YaHei UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnCreate.ForeColor = Color.Black;
+            btnCreate.Image = Properties.Resources.edit;
+            btnCreate.ImageAlign = ContentAlignment.MiddleLeft;
+            btnCreate.Location = new Point(41, 28);
+            btnCreate.Margin = new Padding(4, 3, 4, 3);
+            btnCreate.Name = "btnCreate";
+            btnCreate.Padding = new Padding(12, 0, 0, 0);
+            btnCreate.Size = new Size(142, 39);
+            btnCreate.TabIndex = 5;
+            btnCreate.Text = "      New Request";
+            btnCreate.TextAlign = ContentAlignment.MiddleLeft;
+            btnCreate.UseVisualStyleBackColor = false;
+            btnCreate.Click += btnCreate_Click;
+            // 
+            // dtgridRequestFields
+            // 
+            dtgridRequestFields.AllowUserToAddRows = false;
+            dtgridRequestFields.AllowUserToDeleteRows = false;
+            dtgridRequestFields.AllowUserToResizeRows = false;
+            dtgridRequestFields.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            dtgridRequestFields.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dtgridRequestFields.BackgroundColor = Color.FromArgb(59, 63, 70);
+            dtgridRequestFields.BorderStyle = BorderStyle.None;
+            dtgridRequestFields.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.Single;
+            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = Color.Black;
+            dataGridViewCellStyle1.Font = new Font("Yu Gothic UI Semibold", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle1.ForeColor = Color.White;
+            dataGridViewCellStyle1.NullValue = "0";
+            dataGridViewCellStyle1.Padding = new Padding(3, 5, 0, 3);
+            dataGridViewCellStyle1.SelectionBackColor = Color.FromArgb(64, 64, 64);
+            dataGridViewCellStyle1.SelectionForeColor = Color.White;
+            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.True;
+            dtgridRequestFields.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            dtgridRequestFields.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dtgridRequestFields.EnableHeadersVisualStyles = false;
+            dtgridRequestFields.GridColor = Color.Black;
+            dtgridRequestFields.Location = new Point(41, 83);
+            dtgridRequestFields.Margin = new Padding(0);
+            dtgridRequestFields.Name = "dtgridRequestFields";
+            dtgridRequestFields.ReadOnly = true;
+            dtgridRequestFields.RowHeadersBorderStyle = DataGridViewHeaderBorderStyle.Single;
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = SystemColors.Window;
+            dataGridViewCellStyle2.Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle2.ForeColor = SystemColors.WindowText;
+            dataGridViewCellStyle2.SelectionBackColor = SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.True;
+            dtgridRequestFields.RowHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dtgridRequestFields.RowHeadersVisible = false;
+            dataGridViewCellStyle3.BackColor = Color.Gray;
+            dataGridViewCellStyle3.Font = new Font("Microsoft YaHei UI", 8F);
+            dataGridViewCellStyle3.ForeColor = Color.White;
+            dataGridViewCellStyle3.SelectionBackColor = Color.Silver;
+            dataGridViewCellStyle3.SelectionForeColor = Color.Black;
+            dtgridRequestFields.RowsDefaultCellStyle = dataGridViewCellStyle3;
+            dtgridRequestFields.ScrollBars = ScrollBars.Vertical;
+            dtgridRequestFields.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dtgridRequestFields.Size = new Size(695, 588);
+            dtgridRequestFields.TabIndex = 18;
+            dtgridRequestFields.CellFormatting += dtgridPersFields_CellFormatting;
+            dtgridRequestFields.SelectionChanged += dtgridPersFields_SelectionChanged;
+            // 
+            // RequestManager
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            Controls.Add(tblpnHeader);
+            Margin = new Padding(0);
+            Name = "RequestManager";
+            Size = new Size(1073, 779);
+            tblpnHeader.ResumeLayout(false);
+            pnHeader.ResumeLayout(false);
+            tblpnSideInfo.ResumeLayout(false);
+            tblpnSideInfoLayout.ResumeLayout(false);
+            pnSideInfo.ResumeLayout(false);
+            pnSideInfo.PerformLayout();
+            pnSideInfoButtons.ResumeLayout(false);
+            pnRequestMain.ResumeLayout(false);
+            pnRequestMain.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)dtgridRequestFields).EndInit();
+            ResumeLayout(false);
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.TableLayoutPanel tblpnHeader;
+        private System.Windows.Forms.Panel pnHeader;
+        private System.Windows.Forms.TableLayoutPanel tblpnSideInfo;
+        private System.Windows.Forms.Panel pnSideInfo;
+        private System.Windows.Forms.TextBox txbxProductInfoSI;
+        private System.Windows.Forms.Label lbCaptionSI;
+        private System.Windows.Forms.TableLayoutPanel tblpnSideInfoLayout;
+        private System.Windows.Forms.Panel pnSideInfoButtons;
+        private System.Windows.Forms.Button btnDeleteSelected;
+        private System.Windows.Forms.Button btnEditSelected;
+        private UIElements.RoundedTxBx txbxSearch;
+        private System.Windows.Forms.Button btnCreate;
+        private System.Windows.Forms.ToolTip toolTip1;
+        private System.Windows.Forms.Button btnCloseSideInfo;
+        private System.Windows.Forms.Button btnSearch;
+        private System.Windows.Forms.Button btnReload;
+        private System.Windows.Forms.Button btnHome;
+        private DataGridView dtgridRequestFields;
+        private Panel pnRequestMain;
+        private RadioButton rbtnCompleted;
+        private RadioButton rbtnAll;
+        private RadioButton rbtnOngoing;
+        private RadioButton rbtnPending;
+        private Button btnFilter;
+    }
+}

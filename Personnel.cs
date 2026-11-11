@@ -23,6 +23,7 @@ namespace PrimeMaintenance
         public Department Department { get; set; }
         public abstract PersonnelRole Role { get; }
         public string FullName { get { return this.FirstName + " " + this.MiddleName + " " + this.LastName; } }
+        public string IDNameDisplay { get { return $"Requester ID: {this.Id} - {this.FullName}"; } }
     }
 
     public class Requester : Personnel
@@ -37,6 +38,7 @@ namespace PrimeMaintenance
         public string CivilStatus { get; set; }
         public string DateOfBirth { get; set; }
         public string JobTitle { get; set; }
+        public bool IsArchived { get; set; }
 
         public override PersonnelRole Role => PersonnelRole.MaintenancePersonnel;
 
@@ -86,26 +88,5 @@ namespace PrimeMaintenance
                 return age;
             }
         }
-    }
-
-    public class Department
-    {
-        private int deptId;
-        private string name;
-        private string description;
-        private string location;
-
-        public Department(int deptId, string deptName, string description, string location)
-        {
-            this.deptId = deptId;
-            this.name = deptName;
-            this.description = description;
-            this.location = location;
-        }
-        
-        public int DeptID { get { return this.deptId; } }
-        public string DepartmentName { get { return this.name; } }
-        public string Description { get { return this.description; } }
-        public string Location { get { return this.location; } }
     }
 }

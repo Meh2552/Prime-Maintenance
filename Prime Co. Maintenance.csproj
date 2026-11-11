@@ -19,12 +19,81 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Compile Update="MainTypeManager.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="RequestManager.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="PersManager.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="DeptManager.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Login.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="MainDashboard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Update="UIControls\GridPickerPrompt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UIControls\AddMainTypeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UIControls\AddMainPersForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UIControls\DTRangePrompt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UIControls\EditRequesterForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UIControls\EditDepartmentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UIControls\AddDepartmentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UIControls\AddUserForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UIControls\ConfirmationPrompt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UIControls\EditUserForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UIControls\AddRequesterForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UIControls\AddRequestForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="UIControls\UIElements\RoundedPanel.cs">
       <SubType>Component</SubType>
     </Compile>
     <Compile Update="UIControls\UIElements\RoundedTxBx.cs">
       <SubType>UserControl</SubType>
     </Compile>
+    <Compile Update="UserManager.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
   </ItemGroup>
 
 </Project>

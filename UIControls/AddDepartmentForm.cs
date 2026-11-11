@@ -1,0 +1,119 @@
+﻿using System;
+using System.Runtime.InteropServices;
+
+namespace PrimeMaintenance
+{
+    public partial class AddDepartmentForm : Form
+    {
+
+        private MainSystem sys;
+        private Validator v;
+        private DeptController dc;
+        private string name;
+        private string location;
+        private string description;
+
+        public AddDepartmentForm()
+        {
+            InitializeComponent();
+        }
+
+        public AddDepartmentForm(MainSystem system)
+        {
+            InitializeComponent();
+
+            this.sys = system;
+            this.v = sys.VAL;
+            this.dc = sys.DC;
+        }
+
+        [DllImport("user32.DLL", EntryPoint = "ReleaseCapture")]
+        private extern static void ReleaseCapture();
+        [DllImport("user32.DLL", EntryPoint = "SendMessage")]
+        private extern static void SendMessage(System.IntPtr hWnd, int wMsg, int wParam, int lParam);
+
+        private void pnHeader_MouseDown(object sender, MouseEventArgs e)
+        {
+            ReleaseCapture();
+            SendMessage(this.Handle, 0x112, 0xf012, 0);
+        }
+
+        private void btnAddUser_Click(object sender, EventArgs e)
+        {
+            if (!validateFields())
+            {
+                MessageBox.Show("Unexpected error occurred.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+               return;
+            }
+
+            name = v.readString(txbxName.Texts);
+            location = v.readString(txbxLocation.Texts);
+            description = v.readStringNoEnd(txbxDescription.Text);
+
+            bool checkDuplicate = dc.isDuplicate(name);
+            if (checkDuplicate)
+            {
+                MessageBox.Show("Duplicate department found.", "Department Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            confirmationAddUser();
+
+        }
+
+        private bool validateFields()
+        {
+            bool valid = true;
+
+            lbNameError.Visible = false;
+            lbLocationError.Visible = false;
+
+            string name = v.readString(txbxName.Texts);
+            if (name == null)
+            {
+                lbNameError.Visible = true;
+                lbNameError.Text = "The field cannot be blank";
+                valid = false;
+            }
+
+            string location = v.readString(txbxLocation.Texts);
+            if (location == null)
+            {
+                lbLocationError.Visible = true;
+                lbLocationError.Text = "The field cannot be blank";
+                valid = false;
+            }
+
+            return valid;
+        }
+
+        private void confirmationAddUser()
+        {   
+            UIControls.ConfirmationPrompt confirm = new UIControls.ConfirmationPrompt();
+            confirm.Header = "Create Department Prompt";
+            confirm.Prompt = $"Add new department \"{name}\"?";
+
+            DialogResult results = confirm.ShowDialog();
+
+            if (results == DialogResult.OK)
+            {
+                this.DialogResult = results;
+                loadDepartment();
+                this.Close();
+            }
+        }
+
+        private void loadDepartment()
+        {
+            try
+            {
+                dc.AddDepartment(name, location, description);
+
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Unexpected error occurred: {ex.Message}", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+    }
+}
